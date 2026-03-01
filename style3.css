@@ -1,0 +1,89 @@
+* {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: 'Play', sans-serif;
+  box-sizing: border-box;
+}
+.container-fluid1 {
+  background-color: black;
+  width: 100vw;
+  height: 95vh !important;
+}
+#sayt {
+  background-color: gray;
+  border: 1px solid yellow;
+  list-style: none;
+  height: 50px;
+  text-align: center;
+  justify-content: center;
+  padding-top: 6px !important;
+  margin-left: -20px;
+}
+#sayt #sahifa {
+  text-decoration: none;
+  color: black;
+  font-style: italic;
+}
+.box2 {
+  width: 50.5%;
+  height: 8.4vh;
+  position: absolute;
+  top: -10px;
+  left: 49.5%;
+  background-color: silver;
+}
+#place-1 {
+  width: 49.4%;
+  height: 94.5vh;
+  background-color: black;
+}
+#place-1 input {
+  width: 80% !important;
+  height: 40px;
+  background-color: yellow;
+  border: 1px solid black;
+  border-radius: 4px;
+  padding-left: 20px !important;
+}
+
+#place-1 button {
+  width: 83.5%;
+  height: 50px;
+  margin-left: 35px !important;
+  margin-top: 30px !important;
+  background-color: yellow !important;
+  color: black;
+  font-size: 25px;
+  font-weight: 700;
+}
+#place-1 button:active {
+  background-color: black !important;
+  color: yellow !important;
+}
+
+#place-2 {
+  background-image: url(https://img.freepik.com/free-photo/top-view-table-full-of-delicious-food-composition_23-2149141352.jpg?size=626&ext=jpg&ga=GA1.1.1413502914.1696982400&semt=ais);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  position: absolute;
+  left: 49.4%;
+  top: 7%;
+  width: 50.6vw;
+  height: 93vh;
+}
+#table {
+  width: 700px;
+  margin-left: 50px !important;
+  margin-top: 50px !important;
+  border: 1px solid yellow;
+  display: none;
+}
+#nomlar {
+  width: 500px;
+  font-size: 30px;
+  color: yellow;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}

@@ -1,0 +1,86 @@
+* {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: 'Play', sans-serif;
+  box-sizing: border-box;
+}
+.container-fluid1 {
+  background-color: black;
+  width: 97vw;
+  height: 100vh;
+}
+#sayt {
+  background-color: gray;
+  border: 1px solid yellow;
+  list-style: none;
+  height: 50px;
+  text-align: center;
+  justify-content: center;
+  padding-top: 6px !important;
+  margin-left: -20px;
+}
+#sayt #sahifa {
+  text-decoration: none;
+  color: black;
+  font-style: italic;
+}
+.box {
+  width: 104.15% !important;
+  height: 50vh;
+  background: linear-gradient(red, yellow, green, blue);
+  margin-top: 0px;
+  overflow: scroll;
+  border: 5px solid white;
+  margin-left: 1px;
+}
+.foto-place {
+  width: 103.9%;
+  margin-top: 0px;
+  margin-left: 1px;
+}
+.foto-place img {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: white;
+  height: 43vh;
+  transition: 0.9s;
+  z-index: 5;
+}
+.foto-place img:hover {
+  transform: scale(2) translateX(250px) translateY(-120px);
+  transition: 0.9s;
+  z-index: 6;
+  box-shadow: 0px 10px 10px 10px black;
+}
+.foto-place img:nth-child(2):hover {
+  transform: scale(2) translateX(100px) translateY(-120px);
+  transition: 0.9s;
+  z-index: 6;
+  box-shadow: 0px 10px 10px 10px black;
+}
+#foto-loook {
+  width: 49%;
+  height: 7.04vh;
+  position: absolute;
+  left: 52%;
+  top: 10px;
+}
+#foto-loook img {
+  width: 104.2%;
+  height: 91.52vh;
+  position: absolute;
+  top: 100%;
+  left: 0%;
+}
+.box2 {
+  width: 104.05%;
+  height: 8.4vh;
+  position: absolute;
+  top: -10px;
+  left: 0px;
+  background-color: silver;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
